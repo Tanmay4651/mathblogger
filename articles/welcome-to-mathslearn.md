@@ -1,13 +1,1 @@
-# Welcome to Maths Learn
-
-Maths ko easy banao, step by step seekho.
-
-## Is site par kya milega
-- Simple explanations
-- Solved examples
-- Practice problems
-
-## Shuru kaise karein
-1. Koi topic chuno
-2. Concept samjho
-3. Practice karo
+Welcome to Maths Learn! Here you'll find simple explanations, solved examples, and practice problems to help you understand maths with confidence. Pick a topic, start learning, and watch your skills grow one step at a time.
